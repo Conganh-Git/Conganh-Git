@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Anh 👋
 
-<!--
-**Conganh-Git/Conganh-Git** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm learning **Unity (C#)** and building small game projects to improve my programming skills and create a strong portfolio.
 
-Here are some ideas to get you started:
+## 🔧 Skills
+- Unity (2D) • C#
+- Git & GitHub (commit / push / branching basics)
+- Gameplay systems: spawning, scoring, UI, restart flow
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎮 Featured Project
+- **Flappy Bird (Unity)**: https://github.com/Conganh-Git/Flappy-bird-unity
+
+## 🎯 Goal
+Looking for opportunities to grow in **Software Development / Game Development** and keep improving through real projects.
