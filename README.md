@@ -11,4 +11,4 @@ I'm learning **Unity (C#)** and building small game projects to improve my progr
 - **Flappy Bird (Unity)**: https://github.com/Conganh-Git/Flappy-bird-unity
 
 ## 🎯 Goal
-Looking for opportunities to grow in **Software Development / Game Development** and keep improving through real projects.
+Looking for opportunities to grow in **Game Development** and keep improving through real projects.
